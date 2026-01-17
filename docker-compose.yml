@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sams_app
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      - DB_HOST=db
+      - DB_DATABASE=sams_db
+      - DB_USERNAME=sams_user
+      - DB_PASSWORD=sams_password
+      - APP_ENV=production
+      - APP_DEBUG=false
+    depends_on:
+      - db
+    networks:
+      - sams_network
+
+  db:
+    image: mysql:8.0
+    container_name: sams_db
+    restart: always
+    environment:
+      - MYSQL_DATABASE=sams_db
+      - MYSQL_USER=sams_user
+      - MYSQL_PASSWORD=sams_password
+      - MYSQL_ROOT_PASSWORD=sams_root_password
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database/sql:/docker-entrypoint-initdb.d
+    networks:
+      - sams_network
+
+networks:
+  sams_network:
+    driver: bridge
+
+volumes:
+  db_data:

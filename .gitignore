@@ -1,0 +1,16 @@
+/vendor
+/node_modules
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+.DS_Store
+.idea
+.vscode
+*.sql
+*.log

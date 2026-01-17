@@ -1,0 +1,392 @@
+/**
+ * SAMS Design System v2.0
+ * Comprehensive design token system inspired by modern enterprise applications
+ * Based on UI/UX Improvement Design Document
+ */
+
+/* ========================================
+   DESIGN TOKENS - COLOR SYSTEM
+   ======================================== */
+
+:root {
+    /* Primary Brand Colors - Professional Blue Palette */
+    --color-primary: #0066FF;
+    --color-primary-dark: #0052CC;
+    --color-primary-light: #4D94FF;
+    --color-primary-ultralight: #E6F2FF;
+    
+    /* Secondary Accent Colors */
+    --color-secondary: #00C7B1;
+    --color-secondary-dark: #00A391;
+    --color-secondary-light: #33D4C3;
+    
+    /* Tertiary Accent */
+    --color-accent: #FF6B00;
+    --color-accent-dark: #CC5500;
+    --color-accent-light: #FF8C33;
+    
+    /* Neutral Palette - Modern Grays (9-shade system) */
+    --color-neutral-50: #FAFBFC;
+    --color-neutral-100: #F4F5F7;
+    --color-neutral-200: #EBECF0;
+    --color-neutral-300: #DFE1E6;
+    --color-neutral-400: #C1C7D0;
+    --color-neutral-500: #A5ADBA;
+    --color-neutral-600: #7A869A;
+    --color-neutral-700: #505F79;
+    --color-neutral-800: #172B4D;
+    --color-neutral-900: #091E42;
+    
+    /* Semantic Colors - Success */
+    --color-success: #00875A;
+    --color-success-light: #E3FCEF;
+    --color-success-dark: #006644;
+    
+    /* Semantic Colors - Error */
+    --color-error: #DE350B;
+    --color-error-light: #FFEBE6;
+    --color-error-dark: #BF2600;
+    
+    /* Semantic Colors - Warning */
+    --color-warning: #FFAB00;
+    --color-warning-light: #FFFAE6;
+    --color-warning-dark: #FF8B00;
+    
+    /* Semantic Colors - Info */
+    --color-info: #0065FF;
+    --color-info-light: #DEEBFF;
+    --color-info-dark: #0052CC;
+    
+    /* Background System */
+    --color-bg-primary: #FFFFFF;
+    --color-bg-secondary: #FAFBFC;
+    --color-bg-tertiary: #F4F5F7;
+    --color-bg-overlay: rgba(9, 30, 66, 0.54);
+    
+    /* Border Colors */
+    --color-border-light: #EBECF0;
+    --color-border-medium: #DFE1E6;
+    --color-border-dark: #C1C7D0;
+    
+    /* Text Colors */
+    --color-text-primary: #091E42;
+    --color-text-secondary: #505F79;
+    --color-text-tertiary: #7A869A;
+    --color-text-disabled: #A5ADBA;
+    --color-text-inverse: #FFFFFF;
+    
+    /* ========================================
+       TYPOGRAPHY SYSTEM
+       ======================================== */
+    
+    /* Font Families */
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    --font-heading: 'Poppins', 'Inter', sans-serif;
+    --font-mono: 'SF Mono', 'Monaco', 'Cascadia Code', 'Courier New', monospace;
+    
+    /* Font Sizes (14px base) */
+    --font-size-10: 0.625rem;      /* 10px */
+    --font-size-11: 0.6875rem;     /* 11px */
+    --font-size-12: 0.75rem;       /* 12px */
+    --font-size-13: 0.8125rem;     /* 13px */
+    --font-size-14: 0.875rem;      /* 14px - Base */
+    --font-size-15: 0.9375rem;     /* 15px */
+    --font-size-16: 1rem;          /* 16px */
+    --font-size-18: 1.125rem;      /* 18px */
+    --font-size-20: 1.25rem;       /* 20px */
+    --font-size-24: 1.5rem;        /* 24px */
+    --font-size-28: 1.75rem;       /* 28px */
+    --font-size-32: 2rem;          /* 32px */
+    --font-size-36: 2.25rem;       /* 36px */
+    --font-size-42: 2.625rem;      /* 42px */
+    --font-size-48: 3rem;          /* 48px */
+    
+    /* Font Weights */
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+    
+    /* Line Heights */
+    --line-height-tight: 1.2;
+    --line-height-snug: 1.375;
+    --line-height-base: 1.5;
+    --line-height-relaxed: 1.6;
+    --line-height-loose: 1.8;
+    
+    /* Letter Spacing */
+    --letter-spacing-tight: -0.01em;
+    --letter-spacing-normal: 0;
+    --letter-spacing-wide: 0.05em;
+    --letter-spacing-wider: 0.1em;
+    
+    /* ========================================
+       SPACING SYSTEM (8px base grid)
+       ======================================== */
+    
+    --space-0: 0;
+    --space-1: 0.0625rem;    /* 1px */
+    --space-2: 0.125rem;     /* 2px */
+    --space-4: 0.25rem;      /* 4px */
+    --space-6: 0.375rem;     /* 6px */
+    --space-8: 0.5rem;       /* 8px */
+    --space-10: 0.625rem;    /* 10px */
+    --space-12: 0.75rem;     /* 12px */
+    --space-16: 1rem;        /* 16px */
+    --space-20: 1.25rem;     /* 20px */
+    --space-24: 1.5rem;      /* 24px */
+    --space-28: 1.75rem;     /* 28px */
+    --space-32: 2rem;        /* 32px */
+    --space-36: 2.25rem;     /* 36px */
+    --space-40: 2.5rem;      /* 40px */
+    --space-48: 3rem;        /* 48px */
+    --space-56: 3.5rem;      /* 56px */
+    --space-64: 4rem;        /* 64px */
+    --space-80: 5rem;        /* 80px */
+    --space-96: 6rem;        /* 96px */
+    --space-112: 7rem;       /* 112px */
+    --space-128: 8rem;       /* 128px */
+    
+    /* ========================================
+       BORDER RADIUS
+       ======================================== */
+    
+    --radius-none: 0;
+    --radius-sm: 0.125rem;    /* 2px */
+    --radius-base: 0.25rem;   /* 4px */
+    --radius-md: 0.375rem;    /* 6px */
+    --radius-lg: 0.5rem;      /* 8px */
+    --radius-xl: 0.75rem;     /* 12px */
+    --radius-2xl: 1rem;       /* 16px */
+    --radius-3xl: 1.5rem;     /* 24px */
+    --radius-full: 9999px;    /* Circle */
+    
+    /* ========================================
+       SHADOW SYSTEM (Elevation)
+       ======================================== */
+    
+    --shadow-xs: 0 1px 2px 0 rgba(9, 30, 66, 0.08);
+    --shadow-sm: 0 1px 3px 0 rgba(9, 30, 66, 0.12), 0 1px 2px 0 rgba(9, 30, 66, 0.08);
+    --shadow-md: 0 4px 6px -1px rgba(9, 30, 66, 0.12), 0 2px 4px -1px rgba(9, 30, 66, 0.08);
+    --shadow-lg: 0 10px 15px -3px rgba(9, 30, 66, 0.12), 0 4px 6px -2px rgba(9, 30, 66, 0.08);
+    --shadow-xl: 0 20px 25px -5px rgba(9, 30, 66, 0.12), 0 10px 10px -5px rgba(9, 30, 66, 0.08);
+    --shadow-2xl: 0 25px 50px -12px rgba(9, 30, 66, 0.25);
+    --shadow-inner: inset 0 2px 4px 0 rgba(9, 30, 66, 0.08);
+    --shadow-none: 0 0 #0000;
+    
+    /* Focus Ring Shadows */
+    --shadow-focus-primary: 0 0 0 3px rgba(0, 102, 255, 0.15);
+    --shadow-focus-error: 0 0 0 3px rgba(222, 53, 11, 0.15);
+    --shadow-focus-success: 0 0 0 3px rgba(0, 135, 90, 0.15);
+    
+    /* ========================================
+       TRANSITIONS AND ANIMATIONS
+       ======================================== */
+    
+    /* Timing Functions */
+    --ease-in: cubic-bezier(0.4, 0, 1, 1);
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    /* Duration */
+    --duration-instant: 100ms;
+    --duration-fast: 150ms;
+    --duration-base: 200ms;
+    --duration-slow: 300ms;
+    --duration-slower: 400ms;
+    --duration-slowest: 500ms;
+    
+    /* ========================================
+       LAYOUT CONSTANTS
+       ======================================== */
+    
+    --sidebar-width: 256px;
+    --sidebar-collapsed: 64px;
+    --topbar-height: 64px;
+    --content-max-width: 1440px;
+    --content-max-width-narrow: 960px;
+    --content-max-width-wide: 1920px;
+    
+    /* Grid Gutters */
+    --grid-gutter: 24px;
+    --grid-gutter-sm: 16px;
+    --grid-gutter-lg: 32px;
+    
+    /* ========================================
+       Z-INDEX SCALE
+       ======================================== */
+    
+    --z-base: 0;
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-fixed: 300;
+    --z-modal-backdrop: 400;
+    --z-modal: 500;
+    --z-popover: 600;
+    --z-toast: 700;
+    --z-tooltip: 800;
+    
+    /* ========================================
+       BREAKPOINTS
+       ======================================== */
+    
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+    --breakpoint-2xl: 1536px;
+}
+
+/* ========================================
+   GLOBAL RESET AND BASE STYLES
+   ======================================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-base);
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-secondary);
+    overflow-x: hidden;
+}
+
+/* ========================================
+   TYPOGRAPHY BASE STYLES
+   ======================================== */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-16);
+}
+
+h1 {
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-extrabold);
+    letter-spacing: var(--letter-spacing-tight);
+}
+
+h2 {
+    font-size: var(--font-size-28);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: var(--letter-spacing-tight);
+}
+
+h3 {
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-semibold);
+}
+
+h4 {
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-semibold);
+}
+
+h5 {
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-semibold);
+}
+
+h6 {
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-wide);
+}
+
+p {
+    margin-bottom: var(--space-16);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+}
+
+a:hover {
+    color: var(--color-primary-dark);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+}
+
+/* ========================================
+   ACCESSIBILITY HELPERS
+   ======================================== */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+.not-sr-only {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+}
+
+/* Focus visible styles for keyboard navigation */
+*:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --color-border-light: #000000;
+        --color-border-medium: #000000;
+    }
+}

@@ -1,0 +1,329 @@
+/**
+ * SAMS Institutional Theme
+ * Nursing and Midwifery Training College, Dadiesoaba
+ * Brand color overrides for institutional identity
+ * Version: 1.0
+ */
+
+/* ========================================
+   INSTITUTIONAL BRAND COLORS
+   Primary Green: #2d5016
+   Brown: #8B4513
+   Gold: #FFD700
+   White: #FFFFFF
+   ======================================== */
+
+:root {
+    /* Institutional Brand Colors */
+    --institutional-primary: #2d5016;
+    --institutional-primary-light: #3d6b1f;
+    --institutional-primary-lighter: #4d7c28;
+    --institutional-primary-dark: #1d3c0f;
+    --institutional-primary-ultralight: #e8f2e4;
+    
+    --institutional-secondary: #8B4513;
+    --institutional-secondary-light: #a0571a;
+    --institutional-secondary-dark: #6b340e;
+    --institutional-secondary-ultralight: #f5ebe5;
+    
+    --institutional-accent: #FFD700;
+    --institutional-accent-light: #ffe14d;
+    --institutional-accent-dark: #ccac00;
+    --institutional-accent-ultralight: #fffbeb;
+    
+    --institutional-white: #FFFFFF;
+    --institutional-warm-white: #FAFAF8;
+    
+    /* Override Design System Primary Colors */
+    --color-primary: var(--institutional-primary);
+    --color-primary-dark: var(--institutional-primary-dark);
+    --color-primary-light: var(--institutional-primary-light);
+    --color-primary-ultralight: var(--institutional-primary-ultralight);
+    
+    --brand-primary: var(--institutional-primary);
+    --brand-primary-dark: var(--institutional-primary-dark);
+    --brand-primary-light: var(--institutional-primary-light);
+    
+    /* Override Accent Colors */
+    --color-accent: var(--institutional-accent);
+    --color-accent-dark: var(--institutional-accent-dark);
+    --color-accent-light: var(--institutional-accent-light);
+    
+    --brand-accent: var(--institutional-accent);
+    
+    /* Secondary Colors */
+    --color-secondary: var(--institutional-secondary);
+    --color-secondary-dark: var(--institutional-secondary-dark);
+    --color-secondary-light: var(--institutional-secondary-light);
+    
+    --brand-secondary: var(--institutional-secondary);
+    
+    /* Success Color Override */
+    --color-success: var(--institutional-primary);
+    --color-success-light: var(--institutional-primary-ultralight);
+    --color-success-dark: var(--institutional-primary-dark);
+    
+    --success: var(--institutional-primary);
+    --success-light: var(--institutional-primary-ultralight);
+    
+    /* Background Color Adjustments */
+    --color-bg-primary: var(--institutional-white);
+    --color-bg-secondary: var(--institutional-warm-white);
+    
+    --bg-primary: var(--institutional-white);
+    --bg-secondary: var(--institutional-warm-white);
+    
+    /* Institutional Gold for special highlights */
+    --color-gold: var(--institutional-accent);
+}
+
+/* ========================================
+   BUTTON COMPONENT OVERRIDES
+   ======================================== */
+
+.btn-primary,
+.btn.btn-primary {
+    background-color: var(--institutional-primary);
+    border-color: var(--institutional-primary);
+    color: white;
+}
+
+.btn-primary:hover,
+.btn.btn-primary:hover {
+    background-color: var(--institutional-primary-light);
+    border-color: var(--institutional-primary-light);
+}
+
+.btn-primary:active,
+.btn.btn-primary:active {
+    background-color: var(--institutional-primary-dark);
+    border-color: var(--institutional-primary-dark);
+}
+
+.btn-primary:focus,
+.btn.btn-primary:focus {
+    box-shadow: 0 0 0 3px var(--institutional-primary-ultralight);
+}
+
+.btn-secondary,
+.btn.btn-secondary {
+    background-color: transparent;
+    border-color: var(--institutional-primary);
+    color: var(--institutional-primary);
+}
+
+.btn-secondary:hover,
+.btn.btn-secondary:hover {
+    background-color: var(--institutional-primary-ultralight);
+}
+
+.btn-success,
+.btn.btn-success {
+    background-color: var(--institutional-primary);
+    border-color: var(--institutional-primary);
+}
+
+/* ========================================
+   FORM INPUT OVERRIDES
+   ======================================== */
+
+.form-input:focus,
+.form-control:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--institutional-primary);
+    box-shadow: 0 0 0 3px var(--institutional-primary-ultralight);
+    outline: none;
+}
+
+.form-input.is-valid,
+.form-control.is-valid {
+    border-color: var(--institutional-primary);
+}
+
+/* ========================================
+   LINK OVERRIDES
+   ======================================== */
+
+a {
+    color: var(--institutional-primary);
+}
+
+a:hover {
+    color: var(--institutional-primary-dark);
+}
+
+/* ========================================
+   NAVIGATION OVERRIDES
+   ======================================== */
+
+.nav-link.active {
+    background-color: rgba(45, 80, 22, 0.15);
+    color: white;
+}
+
+.nav-link.active::before {
+    background-color: var(--institutional-accent);
+}
+
+.nav-link:hover {
+    background-color: rgba(45, 80, 22, 0.1);
+}
+
+/* ========================================
+   KPI CARD OVERRIDES
+   ======================================== */
+
+.kpi-card,
+.kpi-card-enterprise {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-primary-light) 100%);
+}
+
+.kpi-card.variant-teal,
+.kpi-card-enterprise.variant-teal {
+    background: linear-gradient(135deg, var(--institutional-secondary) 0%, var(--institutional-secondary-light) 100%);
+}
+
+.kpi-card.variant-purple,
+.kpi-card-enterprise.variant-purple {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-secondary) 100%);
+}
+
+.kpi-card.variant-success,
+.kpi-card-enterprise.variant-success {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-primary-lighter) 100%);
+}
+
+.kpi-card-success {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-primary-light) 100%);
+}
+
+.kpi-card-warning {
+    background: linear-gradient(135deg, var(--institutional-accent) 0%, var(--institutional-accent-light) 100%);
+    color: var(--color-text-primary);
+}
+
+.kpi-card-info {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-primary-light) 100%);
+}
+
+.kpi-card-secondary {
+    background: linear-gradient(135deg, var(--institutional-secondary) 0%, var(--institutional-secondary-light) 100%);
+}
+
+/* ========================================
+   ALERT COMPONENT OVERRIDES
+   ======================================== */
+
+.alert-success,
+.alert.alert-success {
+    background-color: var(--institutional-primary-ultralight);
+    border-color: var(--institutional-primary);
+    color: var(--institutional-primary-dark);
+}
+
+.alert-warning,
+.alert.alert-warning {
+    background-color: var(--institutional-accent-ultralight);
+    border-color: var(--institutional-accent);
+    color: var(--institutional-accent-dark);
+}
+
+/* ========================================
+   BADGE OVERRIDES
+   ======================================== */
+
+.badge-success,
+.badge.badge-success {
+    background-color: var(--institutional-primary);
+}
+
+.badge-warning,
+.badge.badge-warning {
+    background-color: var(--institutional-accent);
+    color: var(--color-text-primary);
+}
+
+/* ========================================
+   TABLE OVERRIDES
+   ======================================== */
+
+.table thead {
+    background-color: var(--institutional-primary-ultralight);
+}
+
+.table tbody tr:hover {
+    background-color: var(--institutional-primary-ultralight);
+}
+
+/* ========================================
+   INSTITUTIONAL MOTTO STYLING
+   ======================================== */
+
+.login-motto,
+.institutional-motto {
+    color: var(--institutional-accent);
+}
+
+/* ========================================
+   INSTITUTIONAL COLOR UTILITIES
+   ======================================== */
+
+.text-institutional-primary {
+    color: var(--institutional-primary);
+}
+
+.text-institutional-accent {
+    color: var(--institutional-accent);
+}
+
+.text-institutional-gold {
+    color: var(--institutional-accent);
+}
+
+.bg-institutional-primary {
+    background-color: var(--institutional-primary);
+}
+
+.bg-institutional-secondary {
+    background-color: var(--institutional-secondary);
+}
+
+.bg-institutional-accent {
+    background-color: var(--institutional-accent);
+}
+
+.border-institutional-primary {
+    border-color: var(--institutional-primary);
+}
+
+/* ========================================
+   FOCUS RING SHADOWS
+   ======================================== */
+
+.focus-institutional:focus,
+*:focus-visible {
+    outline: 2px solid var(--institutional-primary);
+    outline-offset: 2px;
+}
+
+/* ========================================
+   INSTITUTIONAL GRADIENT UTILITIES
+   ======================================== */
+
+.gradient-institutional-primary {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-primary-light) 100%);
+}
+
+.gradient-institutional-secondary {
+    background: linear-gradient(135deg, var(--institutional-secondary) 0%, var(--institutional-secondary-light) 100%);
+}
+
+.gradient-institutional-combined {
+    background: linear-gradient(135deg, var(--institutional-primary) 0%, var(--institutional-secondary) 100%);
+}
+
+.gradient-institutional-accent {
+    background: linear-gradient(135deg, var(--institutional-accent) 0%, var(--institutional-accent-light) 100%);
+}

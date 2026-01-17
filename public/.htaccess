@@ -1,0 +1,33 @@
+# Apache Configuration
+# Place this file in the public directory for proper routing
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Redirect to login if accessing root without auth
+    RewriteBase /
+    
+    # Allow static assets
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # API Routing
+    RewriteRule ^api/v1/(.*)$ api/v1/router.php [QSA,L]
+
+    # Redirect all requests to existing PHP files
+    RewriteCond %{REQUEST_FILENAME} !\.php$
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes
+
+# Set default charset
+AddDefaultCharset UTF-8

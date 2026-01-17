@@ -1,0 +1,102 @@
+openapi: 3.0.0
+info:
+  title: SAMS API
+  description: Student Attendance Management System API
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000/api/v1
+    description: Local Development Server
+
+paths:
+  /auth/login:
+    post:
+      summary: Login User
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+      responses:
+        '200':
+          description: Successful Login
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  token:
+                    type: string
+                  user:
+                    type: object
+
+  /attendance:
+    get:
+      summary: Get Attendance Records
+      parameters:
+        - in: query
+          name: date
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: course_id
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: List of records
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/AttendanceRecord'
+    
+    post:
+      summary: Submit Attendance
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                course_id:
+                  type: integer
+                class_group_id:
+                  type: integer
+                attendance_date:
+                  type: string
+                  format: date
+                records:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      student_id:
+                        type: integer
+                      status:
+                        type: string
+                        enum: [present, absent, late, excused]
+      responses:
+        '200':
+          description: Attendance Recorded
+
+components:
+  schemas:
+    AttendanceRecord:
+      type: object
+      properties:
+        attendance_id:
+          type: integer
+        student_id:
+          type: integer
+        status:
+          type: string
+        date:
+          type: string
